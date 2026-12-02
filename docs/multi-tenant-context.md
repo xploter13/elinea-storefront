@@ -15,7 +15,7 @@ elinea-ecommerce-storefront (Nuxt/Nitro SSR)
         ↓ X-Store-Domain: loja1.elinea.com.br
 @elinea/sdk
         ↓
-elinea-ecommerce-api (Laravel ResolveSite)
+elinea-api (Laravel ResolveSite)
         ↓
 Site + catálogo + tema do onboarding
 ```
@@ -149,7 +149,7 @@ Checklist de aceitação:
 ## Validação técnica
 
 ```powershell
-# elinea-ecommerce-api
+# elinea-api
 php artisan migrate
 php artisan test --compact tests/Feature/StorefrontMultiTenancyTest.php
 
